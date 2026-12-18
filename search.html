@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Search</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Video Game Sales Dashboard</h1>
+
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="search.html">Search</a>
+          <a href="visualizations.html">Graph</a>
+          <a href="about.html">About</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="project-section">
+          <h2>Game Search</h2>
+
+          <div class="search-row">
+            <input
+              type="text"
+              id="game-search"
+              placeholder="Enter a video game title..."
+              aria-label="Video game title"
+            />
+
+            <button type="button">Search</button>
+          </div>
+
+          <div class="filters">
+            <div class="filter">
+              <label for="platform">Platform</label>
+
+              <select id="platform">
+                <option value="">All Platforms</option>
+                <option value="PS3">PlayStation 3</option>
+                <option value="PS4">PlayStation 4</option>
+                <option value="X360">Xbox 360</option>
+                <option value="XOne">Xbox One</option>
+                <option value="Wii">Wii</option>
+                <option value="PC">PC</option>
+              </select>
+            </div>
+
+            <div class="filter">
+              <label for="genre">Genre</label>
+
+              <select id="genre">
+                <option value="">All Genres</option>
+                <option value="Action">Action</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Fighting">Fighting</option>
+                <option value="Misc">Misc</option>
+                <option value="Platform">Platform</option>
+                <option value="Puzzle">Puzzle</option>
+                <option value="Racing">Racing</option>
+                <option value="Role-Playing">Role-Playing</option>
+                <option value="Shooter">Shooter</option>
+                <option value="Simulation">Simulation</option>
+                <option value="Sports">Sports</option>
+                <option value="Strategy">Strategy</option>
+              </select>
+            </div>
+
+            <div class="filter">
+              <label for="year">Release Year</label>
+
+              <select id="year">
+                <option value="">All Years</option>
+                <option value="2016">2016</option>
+                <option value="2015">2015</option>
+                <option value="2014">2014</option>
+                <option value="2013">2013</option>
+                <option value="2012">2012</option>
+                <option value="2011">2011</option>
+                <option value="2010">2010</option>
+              </select>
+            </div>
+
+            <div class="filter">
+              <label for="region">Region</label>
+
+              <select id="region">
+                <option value="">All Regions</option>
+                <option value="NA_Sales">North America</option>
+                <option value="EU_Sales">Europe</option>
+                <option value="JP_Sales">Japan</option>
+                <option value="Other_Sales">Other Regions</option>
+                <option value="Global_Sales">Global</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <section class="dataset-section">
+          <h2>Game Results <span id="result-count"></span></h2>
+
+          <div class="table-container">
+            <table class="results-table">
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Title</th>
+                  <th>Platform</th>
+                  <th>Year</th>
+                  <th>Genre</th>
+                  <th>Publisher</th>
+                  <th>Global Sales</th>
+                </tr>
+              </thead>
+
+              <tbody id="game-results"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="search.js"></script>
+  </body>
+</html>
